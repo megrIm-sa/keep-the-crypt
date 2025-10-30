@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be21b6c032ec454439b36a8ac3433542, type: 3}
+  m_Name: Spikes
+  m_EditorClassIdentifier: 
+  itemName: Spikes
+  icon: {fileID: -1667291958, guid: 3a6fb045934fe834f8fb9aaf3ff5e134, type: 3}
+  description: 
+  price: 20
+  category: 0
+  prefab: {fileID: 3934519737041612001, guid: 572508c7e372c0043be2dec3893f4c2f, type: 3}
+  previewSprite: {fileID: -1667291958, guid: 3a6fb045934fe834f8fb9aaf3ff5e134, type: 3}
+  placementType: 0
+  obstacleMask:
+    serializedVersion: 2
+    m_Bits: 72

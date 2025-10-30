@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Objects
+  - Monsters
+  - BuildTiles
+  - Heroes
+  - FakeCollision
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background 1
+    uniqueID: 3114352803
+    locked: 0
+  - name: Objects
+    uniqueID: 1574589419
+    locked: 0
+  - name: Mosters
+    uniqueID: 2728188291
+    locked: 0
+  - name: Heroes
+    uniqueID: 3329107699
+    locked: 0
+  - name: UI
+    uniqueID: 2655310273
+    locked: 0
+  m_RenderingLayers:
+  - Default
